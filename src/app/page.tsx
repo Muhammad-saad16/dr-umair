@@ -1,5 +1,4 @@
 import EventSlider from "@/components/EventSlider";
-import RotatingPortrait from "@/components/RotatingPortrait";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -14,7 +13,6 @@ import {
   pillars,
   site,
   testimonials,
-  portraits,
 } from "@/lib/data";
 import BookShowcase from "@/components/BookShowcase";
 import PhotoGrid from "@/components/PhotoGrid";
@@ -31,10 +29,43 @@ const strip = [...latestPhotos.slice(0, 14), ...moments];
 export default function Home() {
   return (
     <>
-      {/* ───────── HERO (design 1) ───────── */}
+      {/* ───────── HERO: slider only ───────── */}
       <section className="pattern-light relative overflow-hidden">
-        <div className="mx-auto grid max-w-7xl items-center gap-6 px-4 pt-10 sm:px-6 lg:grid-cols-[1.05fr_1fr] lg:gap-0 lg:px-8 lg:pt-0">
-          <div className="animate-fade-up relative z-10 order-2 pb-24 text-center lg:order-1 lg:py-24">
+        <EventSlider
+          slides={personalities}
+          full
+          className="w-full"
+          aspect="h-[78vh] min-h-[520px] max-h-[760px]"
+        />
+
+        {/* Pillars band with mihrab arch edge */}
+        <div className="relative -mt-16">
+          <ArchEdge />
+          <div className="pattern-dark">
+            <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-3 sm:gap-0 sm:px-6 sm:divide-x sm:divide-gold/40">
+              {pillars.map((p) => {
+                const Icon = pillarIcons[p.icon];
+                return (
+                  <div key={p.title} className="flex items-center justify-center gap-4 sm:px-4">
+                    <Icon className="h-12 w-12 shrink-0 text-gold-light" />
+                    <div>
+                      <h3 className="font-serif text-lg font-semibold tracking-[0.12em] text-gold-light uppercase sm:text-xl">
+                        {p.title}
+                      </h3>
+                      <p className="text-sm text-cream/80">{p.text}</p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────── INTRODUCTION ───────── */}
+      <section className="pattern-light pt-10 pb-6 sm:pt-16">
+        <div className="px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
             <p
               className="text-gold-gradient font-arabic px-4 py-6 text-6xl leading-[1.6] font-bold sm:text-7xl lg:text-8xl"
               lang="ar"
@@ -68,33 +99,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Events slider: Dr. Umair with scholars and dignitaries */}
-          <div className="relative order-1 pb-20 lg:order-2 lg:py-16 lg:pb-24 lg:pl-6">
-            <EventSlider slides={personalities} className="w-full" aspect="aspect-[4/3] sm:aspect-[16/10] lg:aspect-[5/4]" />
-          </div>
-        </div>
-
-        {/* Pillars band with mihrab arch edge */}
-        <div className="relative -mt-16">
-          <ArchEdge />
-          <div className="pattern-dark">
-            <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-3 sm:gap-0 sm:px-6 sm:divide-x sm:divide-gold/40">
-              {pillars.map((p) => {
-                const Icon = pillarIcons[p.icon];
-                return (
-                  <div key={p.title} className="flex items-center justify-center gap-4 sm:px-4">
-                    <Icon className="h-12 w-12 shrink-0 text-gold-light" />
-                    <div>
-                      <h3 className="font-serif text-lg font-semibold tracking-[0.12em] text-gold-light uppercase sm:text-xl">
-                        {p.title}
-                      </h3>
-                      <p className="text-sm text-cream/80">{p.text}</p>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
         </div>
       </section>
 

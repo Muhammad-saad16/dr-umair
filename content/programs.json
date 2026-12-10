@@ -11,14 +11,24 @@
       "poster": "/images/fb/poster-surah-hud.jpg"
     },
     {
-      "title": "Weekly Dars-e-Quran",
-      "subtitle": "Currently: Surah Al-Jinn · with Du'a Hizb al-Bahr & Mehfil-e-Durood",
+      "title": "Al-Madinah al-Munawwarah — Special Dars Series",
+      "subtitle": "Virtues, history, etiquette & rulings — in the light of Al-Shifa, Wafa al-Wafa and Jadhb al-Qulub · from 12 December 2026",
       "day": "Every Saturday",
       "time": "9:00 – 10:00 pm",
       "venue": "City of Knowledge Islamic Research Institute",
       "address": "B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
-      "note": "Families welcome. Separate arrangement for women.",
-      "poster": "/images/fb/poster-surah-jinn.jpg"
+      "note": "For men; families welcome. Separate seating for women.",
+      "poster": "/images/fb/poster-al-madinah-al-munawwarah.jpg"
+    },
+    {
+      "title": "1 Year Specialization in Islamic Jurisprudence (Takhassus fil Fiqh)",
+      "subtitle": "Admissions open 2026–27 · deadline 26 Dec 2026 · interviews 2 Jan · classes begin 9 Jan 2027",
+      "day": "Fri & Sat",
+      "time": "Fri 3:00 – 6:00 pm · Sat 2:00 – 5:00 pm",
+      "venue": "City of Knowledge Islamic Research Institute",
+      "address": "B-105, 13D/1, Gulshan-e-Iqbal, Karachi",
+      "note": "Under the supervision of Dr. Umair Mahmood Siddiqui. Monthly stipend, Arab teachers, separate seating for Alimat. Register via the Google Form · 0336-2342386.",
+      "poster": "/images/fb/poster-takhassus-fil-fiqh-2026-27.jpg"
     }
   ]
 }
